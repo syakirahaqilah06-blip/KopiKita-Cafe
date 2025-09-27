@@ -1,0 +1,22 @@
+/* Descendant selector */
+.card .card-title {
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+/* Responsive tweak */
+@media (max-width: 576px) {
+  .hero-text {
+    font-size: 0.95rem;
+  }
+/* Overlay style */
+.overlay {
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+/* Supaya text atas overlay sentiasa nampak */
+#hero .container {
+  position: relative;
+  z-index: 2;
+}
